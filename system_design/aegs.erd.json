@@ -1,0 +1,915 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 3000,
+    "height": 3000,
+    "scrollTop": -180.717,
+    "scrollLeft": -434.9044,
+    "zoomLevel": 0.88,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "cTxe18q86eZ2H7rUYTiHP",
+      "y-vr52Pszg58PQfEnAkM_",
+      "aLT3b3hthSCWVdWw16yiq",
+      "544Zm0tet8dwpQoeIxOxk",
+      "04HEeCep_bVhroYG3OEYW",
+      "ScLQYOsn1CBuZB8ZxWIjk",
+      "yKkhWIEjiNSKbITYmRIR1"
+    ],
+    "relationshipIds": [
+      "c1cyQtD_PYJhJGbgt5hst",
+      "lETgTFG0qTqE89xKK564R",
+      "j7dmdIy03zONbvpHShtar",
+      "2nxGJU_RcWlzAbJjou_8j",
+      "u_5db5_1lOAZwHHSXAmhA",
+      "k4dnbApC07YGCPImwMLlO"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "cTxe18q86eZ2H7rUYTiHP": {
+        "id": "cTxe18q86eZ2H7rUYTiHP",
+        "name": "dim_entity",
+        "comment": "",
+        "columnIds": [
+          "qvxdkTNNwnVVXYm4dXojD",
+          "BkPSzgCoslWtc5oMOQN3E",
+          "SxQ4F2qVTItwMT0rbdNX9"
+        ],
+        "seqColumnIds": [
+          "Plkil7PTaXRcSYkgp_eB_",
+          "qvxdkTNNwnVVXYm4dXojD",
+          "BkPSzgCoslWtc5oMOQN3E",
+          "wf8F6pCp0JlEwBuBlV_nB",
+          "_4ObizuF2Cghsz73IGqsR",
+          "SxQ4F2qVTItwMT0rbdNX9"
+        ],
+        "ui": {
+          "x": 62.0473,
+          "y": 349.1052,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1761189663303,
+          "createAt": 1761188955753
+        }
+      },
+      "y-vr52Pszg58PQfEnAkM_": {
+        "id": "y-vr52Pszg58PQfEnAkM_",
+        "name": "dim_entity_type",
+        "comment": "",
+        "columnIds": [
+          "nijxTPCYabSrMJxPk9yms",
+          "rKs9wG8TuxR42IfOm36Sd"
+        ],
+        "seqColumnIds": [
+          "nijxTPCYabSrMJxPk9yms",
+          "rKs9wG8TuxR42IfOm36Sd",
+          "xWAF4340vRhAlBboHcfyj"
+        ],
+        "ui": {
+          "x": 69.4845,
+          "y": 76.6117,
+          "zIndex": 51,
+          "widthName": 85,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1761189495935,
+          "createAt": 1761189039716
+        }
+      },
+      "aLT3b3hthSCWVdWw16yiq": {
+        "id": "aLT3b3hthSCWVdWw16yiq",
+        "name": "dim_fraud_role",
+        "comment": "",
+        "columnIds": [
+          "bOW2DTyh02LXL5g9B1C6q",
+          "VKA3GYNbkRa3d50tVyejO"
+        ],
+        "seqColumnIds": [
+          "bOW2DTyh02LXL5g9B1C6q",
+          "VKA3GYNbkRa3d50tVyejO"
+        ],
+        "ui": {
+          "x": 1073.6201,
+          "y": 889.6558,
+          "zIndex": 124,
+          "widthName": 81,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1761214004440,
+          "createAt": 1761189197300
+        }
+      },
+      "544Zm0tet8dwpQoeIxOxk": {
+        "id": "544Zm0tet8dwpQoeIxOxk",
+        "name": "dim_event",
+        "comment": "",
+        "columnIds": [
+          "9TKUlsDVqzjgutgYPNNJ3",
+          "PXUHJun65HgvCy5ms-Ckf"
+        ],
+        "seqColumnIds": [
+          "9TKUlsDVqzjgutgYPNNJ3",
+          "PXUHJun65HgvCy5ms-Ckf"
+        ],
+        "ui": {
+          "x": 1486,
+          "y": 162.165,
+          "zIndex": 154,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1761189483001,
+          "createAt": 1761189234736
+        }
+      },
+      "04HEeCep_bVhroYG3OEYW": {
+        "id": "04HEeCep_bVhroYG3OEYW",
+        "name": "dim_event_provider",
+        "comment": "",
+        "columnIds": [
+          "x5_3FhVfuvSDzEpcLjtjg",
+          "8tLZNRJYZF1b3iUKy9FeN"
+        ],
+        "seqColumnIds": [
+          "x5_3FhVfuvSDzEpcLjtjg",
+          "8tLZNRJYZF1b3iUKy9FeN"
+        ],
+        "ui": {
+          "x": 1483.5979,
+          "y": 470.4743,
+          "zIndex": 189,
+          "widthName": 106,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1761189484534,
+          "createAt": 1761189293127
+        }
+      },
+      "ScLQYOsn1CBuZB8ZxWIjk": {
+        "id": "ScLQYOsn1CBuZB8ZxWIjk",
+        "name": "fact_fraud_event_logs",
+        "comment": "",
+        "columnIds": [
+          "g1oqbmGaTX0-vi1SVSoWh",
+          "hHGTfetCzlT55Ar3-os9_",
+          "1S5AZF7tSV7u2Gpoie1Vz",
+          "pwr7DSIwDEmiDcbjouYxC",
+          "X4ocO4t6_hnXbQSWc2s6M"
+        ],
+        "seqColumnIds": [
+          "g1oqbmGaTX0-vi1SVSoWh",
+          "SH4hi-SHSl1Mnt1pIw8_V",
+          "hHGTfetCzlT55Ar3-os9_",
+          "1S5AZF7tSV7u2Gpoie1Vz",
+          "pwr7DSIwDEmiDcbjouYxC",
+          "X4ocO4t6_hnXbQSWc2s6M"
+        ],
+        "ui": {
+          "x": 790.8144,
+          "y": 283.5051,
+          "zIndex": 234,
+          "widthName": 116,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1761266044719,
+          "createAt": 1761189362048
+        }
+      },
+      "yKkhWIEjiNSKbITYmRIR1": {
+        "id": "yKkhWIEjiNSKbITYmRIR1",
+        "name": "fact_involved_entity",
+        "comment": "",
+        "columnIds": [
+          "ZDz5JRmHhX6wV6REZL8-h",
+          "Z3KOOfFwMK1GJn3oUl-dd",
+          "yfTg_0xOPAvlyG182pzaB"
+        ],
+        "seqColumnIds": [
+          "ZDz5JRmHhX6wV6REZL8-h",
+          "Z3KOOfFwMK1GJn3oUl-dd",
+          "yfTg_0xOPAvlyG182pzaB"
+        ],
+        "ui": {
+          "x": 542.4031,
+          "y": 572.5381,
+          "zIndex": 309,
+          "widthName": 106,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1761213999524,
+          "createAt": 1761189502686
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "qvxdkTNNwnVVXYm4dXojD": {
+        "id": "qvxdkTNNwnVVXYm4dXojD",
+        "tableId": "cTxe18q86eZ2H7rUYTiHP",
+        "name": "id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189322677,
+          "createAt": 1761188970769
+        }
+      },
+      "BkPSzgCoslWtc5oMOQN3E": {
+        "id": "BkPSzgCoslWtc5oMOQN3E",
+        "tableId": "cTxe18q86eZ2H7rUYTiHP",
+        "name": "key",
+        "comment": "",
+        "dataType": "VARCHAR",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761190179810,
+          "createAt": 1761189015961
+        }
+      },
+      "nijxTPCYabSrMJxPk9yms": {
+        "id": "nijxTPCYabSrMJxPk9yms",
+        "tableId": "y-vr52Pszg58PQfEnAkM_",
+        "name": "id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189326172,
+          "createAt": 1761189046706
+        }
+      },
+      "rKs9wG8TuxR42IfOm36Sd": {
+        "id": "rKs9wG8TuxR42IfOm36Sd",
+        "tableId": "y-vr52Pszg58PQfEnAkM_",
+        "name": "name",
+        "comment": "",
+        "dataType": "VARCHAR",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189064457,
+          "createAt": 1761189056620
+        }
+      },
+      "Plkil7PTaXRcSYkgp_eB_": {
+        "id": "Plkil7PTaXRcSYkgp_eB_",
+        "tableId": "cTxe18q86eZ2H7rUYTiHP",
+        "name": "entity_type_id",
+        "comment": "",
+        "dataType": "uuid",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 75,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189079004,
+          "createAt": 1761189070257
+        }
+      },
+      "xWAF4340vRhAlBboHcfyj": {
+        "id": "xWAF4340vRhAlBboHcfyj",
+        "tableId": "y-vr52Pszg58PQfEnAkM_",
+        "name": "entity_type_id",
+        "comment": "",
+        "dataType": "uuid",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 75,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189096829,
+          "createAt": 1761189096829
+        }
+      },
+      "wf8F6pCp0JlEwBuBlV_nB": {
+        "id": "wf8F6pCp0JlEwBuBlV_nB",
+        "tableId": "cTxe18q86eZ2H7rUYTiHP",
+        "name": "entity_type_id",
+        "comment": "",
+        "dataType": "uuid",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 75,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189097598,
+          "createAt": 1761189097598
+        }
+      },
+      "_4ObizuF2Cghsz73IGqsR": {
+        "id": "_4ObizuF2Cghsz73IGqsR",
+        "tableId": "cTxe18q86eZ2H7rUYTiHP",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189111860,
+          "createAt": 1761189111860
+        }
+      },
+      "SxQ4F2qVTItwMT0rbdNX9": {
+        "id": "SxQ4F2qVTItwMT0rbdNX9",
+        "tableId": "cTxe18q86eZ2H7rUYTiHP",
+        "name": "entity_type_id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 75,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189326172,
+          "createAt": 1761189157318
+        }
+      },
+      "bOW2DTyh02LXL5g9B1C6q": {
+        "id": "bOW2DTyh02LXL5g9B1C6q",
+        "tableId": "aLT3b3hthSCWVdWw16yiq",
+        "name": "id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189328745,
+          "createAt": 1761189206291
+        }
+      },
+      "VKA3GYNbkRa3d50tVyejO": {
+        "id": "VKA3GYNbkRa3d50tVyejO",
+        "tableId": "aLT3b3hthSCWVdWw16yiq",
+        "name": "name",
+        "comment": "",
+        "dataType": "VARCHAR",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189223315,
+          "createAt": 1761189215396
+        }
+      },
+      "9TKUlsDVqzjgutgYPNNJ3": {
+        "id": "9TKUlsDVqzjgutgYPNNJ3",
+        "tableId": "544Zm0tet8dwpQoeIxOxk",
+        "name": "id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189443041,
+          "createAt": 1761189252480
+        }
+      },
+      "PXUHJun65HgvCy5ms-Ckf": {
+        "id": "PXUHJun65HgvCy5ms-Ckf",
+        "tableId": "544Zm0tet8dwpQoeIxOxk",
+        "name": "name",
+        "comment": "",
+        "dataType": "VARCHAR",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189270160,
+          "createAt": 1761189264830
+        }
+      },
+      "x5_3FhVfuvSDzEpcLjtjg": {
+        "id": "x5_3FhVfuvSDzEpcLjtjg",
+        "tableId": "04HEeCep_bVhroYG3OEYW",
+        "name": "id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189334672,
+          "createAt": 1761189312052
+        }
+      },
+      "8tLZNRJYZF1b3iUKy9FeN": {
+        "id": "8tLZNRJYZF1b3iUKy9FeN",
+        "tableId": "04HEeCep_bVhroYG3OEYW",
+        "name": "name",
+        "comment": "",
+        "dataType": "VARCHAR",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189344151,
+          "createAt": 1761189336076
+        }
+      },
+      "g1oqbmGaTX0-vi1SVSoWh": {
+        "id": "g1oqbmGaTX0-vi1SVSoWh",
+        "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+        "name": "id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189383783,
+          "createAt": 1761189373006
+        }
+      },
+      "SH4hi-SHSl1Mnt1pIw8_V": {
+        "id": "SH4hi-SHSl1Mnt1pIw8_V",
+        "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+        "name": "event_",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189390784,
+          "createAt": 1761189384988
+        }
+      },
+      "hHGTfetCzlT55Ar3-os9_": {
+        "id": "hHGTfetCzlT55Ar3-os9_",
+        "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+        "name": "event_id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189443041,
+          "createAt": 1761189400572
+        }
+      },
+      "1S5AZF7tSV7u2Gpoie1Vz": {
+        "id": "1S5AZF7tSV7u2Gpoie1Vz",
+        "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+        "name": "event_provider_id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 96,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189440297,
+          "createAt": 1761189435854
+        }
+      },
+      "pwr7DSIwDEmiDcbjouYxC": {
+        "id": "pwr7DSIwDEmiDcbjouYxC",
+        "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+        "name": "timestamp",
+        "comment": "",
+        "dataType": "MEDIUMINT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 68,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189478701,
+          "createAt": 1761189448644
+        }
+      },
+      "X4ocO4t6_hnXbQSWc2s6M": {
+        "id": "X4ocO4t6_hnXbQSWc2s6M",
+        "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+        "name": "fraud_score",
+        "comment": "",
+        "dataType": "FLOAT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 63,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189479576,
+          "createAt": 1761189469786
+        }
+      },
+      "ZDz5JRmHhX6wV6REZL8-h": {
+        "id": "ZDz5JRmHhX6wV6REZL8-h",
+        "tableId": "yKkhWIEjiNSKbITYmRIR1",
+        "name": "event_log_id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 68,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189540840,
+          "createAt": 1761189536355
+        }
+      },
+      "Z3KOOfFwMK1GJn3oUl-dd": {
+        "id": "Z3KOOfFwMK1GJn3oUl-dd",
+        "tableId": "yKkhWIEjiNSKbITYmRIR1",
+        "name": "entity_id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189645723,
+          "createAt": 1761189631286
+        }
+      },
+      "yfTg_0xOPAvlyG182pzaB": {
+        "id": "yfTg_0xOPAvlyG182pzaB",
+        "tableId": "yKkhWIEjiNSKbITYmRIR1",
+        "name": "entity_role_id",
+        "comment": "",
+        "dataType": "UUID",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 72,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1761189650274,
+          "createAt": 1761189639916
+        }
+      }
+    },
+    "relationshipEntities": {
+      "c1cyQtD_PYJhJGbgt5hst": {
+        "id": "c1cyQtD_PYJhJGbgt5hst",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "y-vr52Pszg58PQfEnAkM_",
+          "columnIds": [
+            "nijxTPCYabSrMJxPk9yms"
+          ],
+          "x": 251.9845,
+          "y": 180.61169999999998,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "cTxe18q86eZ2H7rUYTiHP",
+          "columnIds": [
+            "SxQ4F2qVTItwMT0rbdNX9"
+          ],
+          "x": 252.0473,
+          "y": 349.1052,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1761189623364,
+          "createAt": 1761189157318
+        }
+      },
+      "lETgTFG0qTqE89xKK564R": {
+        "id": "lETgTFG0qTqE89xKK564R",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "544Zm0tet8dwpQoeIxOxk",
+          "columnIds": [
+            "9TKUlsDVqzjgutgYPNNJ3"
+          ],
+          "x": 1486,
+          "y": 214.165,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+          "columnIds": [
+            "hHGTfetCzlT55Ar3-os9_"
+          ],
+          "x": 1199.8144,
+          "y": 327.5051,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1761189610108,
+          "createAt": 1761189400572
+        }
+      },
+      "j7dmdIy03zONbvpHShtar": {
+        "id": "j7dmdIy03zONbvpHShtar",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "04HEeCep_bVhroYG3OEYW",
+          "columnIds": [
+            "x5_3FhVfuvSDzEpcLjtjg"
+          ],
+          "x": 1483.5979,
+          "y": 522.4743000000001,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+          "columnIds": [
+            "1S5AZF7tSV7u2Gpoie1Vz"
+          ],
+          "x": 1199.8144,
+          "y": 415.5051,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1761189605212,
+          "createAt": 1761189435854
+        }
+      },
+      "2nxGJU_RcWlzAbJjou_8j": {
+        "id": "2nxGJU_RcWlzAbJjou_8j",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "ScLQYOsn1CBuZB8ZxWIjk",
+          "columnIds": [
+            "g1oqbmGaTX0-vi1SVSoWh"
+          ],
+          "x": 995.3144,
+          "y": 459.5051,
+          "direction": 8
+        },
+        "end": {
+          "tableId": "yKkhWIEjiNSKbITYmRIR1",
+          "columnIds": [
+            "ZDz5JRmHhX6wV6REZL8-h"
+          ],
+          "x": 919.4031,
+          "y": 604.5381,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1761189618263,
+          "createAt": 1761189536355
+        }
+      },
+      "u_5db5_1lOAZwHHSXAmhA": {
+        "id": "u_5db5_1lOAZwHHSXAmhA",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "cTxe18q86eZ2H7rUYTiHP",
+          "columnIds": [
+            "qvxdkTNNwnVVXYm4dXojD"
+          ],
+          "x": 442.0473,
+          "y": 413.1052,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "yKkhWIEjiNSKbITYmRIR1",
+          "columnIds": [
+            "Z3KOOfFwMK1GJn3oUl-dd"
+          ],
+          "x": 542.4031,
+          "y": 636.5381,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1761189631286,
+          "createAt": 1761189631286
+        }
+      },
+      "k4dnbApC07YGCPImwMLlO": {
+        "id": "k4dnbApC07YGCPImwMLlO",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "aLT3b3hthSCWVdWw16yiq",
+          "columnIds": [
+            "bOW2DTyh02LXL5g9B1C6q"
+          ],
+          "x": 1073.6201,
+          "y": 941.6558,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "yKkhWIEjiNSKbITYmRIR1",
+          "columnIds": [
+            "yfTg_0xOPAvlyG182pzaB"
+          ],
+          "x": 919.4031,
+          "y": 668.5381,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1761189639916,
+          "createAt": 1761189639916
+        }
+      }
+    },
+    "indexEntities": {
+      "TwmtVoikS4QAeTlDzm2L7": {
+        "id": "TwmtVoikS4QAeTlDzm2L7",
+        "name": "",
+        "tableId": "cTxe18q86eZ2H7rUYTiHP",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1761189123172,
+          "createAt": 1761189123172
+        }
+      }
+    },
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}
